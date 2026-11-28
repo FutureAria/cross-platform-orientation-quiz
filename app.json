@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "orientation-quiz",
+    "slug": "orientation-quiz",
+    "version": "1.0.0",
+    "orientation": "portrait"
+  }
+}
